@@ -188,6 +188,31 @@ h3 { font-size: 26px; }
 .short-bio { border: 1px solid var(--rule); border-left: 4px solid var(--copper); padding: 30px 32px; max-width: 860px; background: var(--white); }
 .short-bio p:last-child { margin: 0; }
 
+/* Resources and Printables */
+.resource-groups { display: grid; gap: 56px; }
+.resource-group h2 { margin-bottom: 8px; }
+.resource-group .group-intro { margin: 0 0 18px; color: var(--muted); max-width: 680px; }
+.coming-soon { margin: 0; font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--plum); }
+.resource { border-left: 3px solid var(--rule); padding: 4px 0 4px 20px; margin: 0 0 24px; max-width: 760px; }
+.resource h3 { font-size: 24px; }
+.resource h3 a { text-decoration: none; }
+.resource p { margin: 6px 0 0; }
+.resource .meta { font-size: 14px; color: var(--muted); }
+.resource .credit { font-size: 13px; color: var(--muted); }
+
+/* Unlock screen */
+.unlock { max-width: 520px; border: 1px solid var(--rule); background: var(--white); padding: 34px 32px; }
+.unlock h2 { font-size: 32px; margin-bottom: 10px; }
+.unlock p { margin: 0 0 18px; }
+.unlock label { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--copper); margin-bottom: 6px; }
+.unlock input[type="text"] { width: 100%; font: inherit; font-size: 17px; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 2px; color: var(--ink); }
+.unlock input[type="text"]:focus { outline: 2px solid var(--plum); outline-offset: 1px; border-color: var(--plum); }
+.unlock .remember { display: flex; align-items: center; gap: 8px; margin: 16px 0 22px; font-size: 15px; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.unlock .remember input { width: 18px; height: 18px; accent-color: var(--plum); }
+.unlock button:disabled { opacity: 0.6; cursor: progress; }
+.unlock-msg { min-height: 1.6em; margin: 16px 0 6px !important; color: var(--mauve); font-weight: 500; }
+.unlock-help { font-size: 15px; color: var(--muted); margin: 0 !important; }
+
 /* Responsive */
 @media (max-width: 960px) {
   .journey { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }

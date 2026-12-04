@@ -1,0 +1,4 @@
+# Never publish the unlocked Participant Resources page or any local secrets
+*-unlocked.html
+*unlocked*
+.env
