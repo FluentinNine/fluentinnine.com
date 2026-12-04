@@ -189,6 +189,16 @@ h3 { font-size: 26px; }
 .short-bio p:last-child { margin: 0; }
 
 /* Responsive */
+/* Testimonials */
+.testimonials { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.testimonial { margin: 0; border: 1px solid var(--rule); background: var(--white); padding: 34px 32px; display: flex; flex-direction: column; }
+.testimonial::before { content: "\201C"; font-family: var(--serif); font-size: 72px; line-height: 0.6; color: var(--plum); }
+.testimonial blockquote { margin: 18px 0 0; }
+.testimonial blockquote p { margin: 0 0 14px; font-size: 17px; }
+.testimonial figcaption { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--rule); }
+.testimonial .who { display: block; font-weight: 600; color: var(--plum-deep); }
+.testimonial .context { display: block; margin-top: 4px; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--copper); }
+
 @media (max-width: 960px) {
   .journey { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }
   .journey > div, .journey > div:first-child, .journey > div:last-child { border-left: 0; padding: 0 16px 0 0; }
@@ -197,7 +207,7 @@ h3 { font-size: 26px; }
 @media (max-width: 720px) {
   body { font-size: 16px; }
   .section { padding: 56px 0; }
-  .journey, .paths, .cols, .packages, .notes, .contact, .cards, .bio { grid-template-columns: minmax(0, 1fr); }
+  .journey, .paths, .cols, .packages, .notes, .contact, .cards, .bio, .testimonials { grid-template-columns: minmax(0, 1fr); }
   .bio { gap: 32px; }
   .bio-photo { position: static; max-width: 360px; }
   .cols { row-gap: 36px; }

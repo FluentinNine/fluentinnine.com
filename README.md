@@ -7,6 +7,7 @@ The website for Fluent in Nine, an Enneagram practice by Katie Hill, Certified E
 - `about.html` is Katie's bio page, with her photo (`images/katie-hill.jpg`) and a short third person bio for programs.
 - `teams.html` covers workshops for teams and organizations, with pricing and how to request a quote.
 - `individuals.html` covers sessions, packages, and the free discovery call for individuals and couples.
+- `testimonials.html` holds client testimonials. It's drafted on the `testimonials` branch, not linked in the menu, and has a `noindex` tag. At launch: merge to `main`, add it to the menu on every page, and remove the `noindex` line.
 - `404.html` is the page shown for broken links.
 
 ## Editing
