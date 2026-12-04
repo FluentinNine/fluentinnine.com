@@ -12,7 +12,7 @@ The website for Fluent in Nine, an Enneagram practice by Katie Hill, Certified E
 - `404.html` is the page shown for broken links.
 
 ## Participant Resources (locked page)
-The readable copy of the Resources page lives only on Katie's E drive, at `E:\Fluent in Nine An Enneagram Practice\FIN Website\resources-unlocked.html`. It is never committed here, and `.gitignore` blocks it as a safety net.
+The readable copy of the Resources page lives only on Katie's E drive, at `E:\Fluent in Nine An Enneagram Practice\Resources (FIN website behind code)\resources-unlocked.html`. It is never committed here, and `.gitignore` blocks it as a safety net.
 
 To publish a change: edit the unlocked copy, then run
 `FIN_CODE="the-code" node tools/lock-page.mjs path/to/resources-unlocked.html`
