@@ -239,3 +239,4 @@ h3 { font-size: 26px; }
   .price-line strong { font-size: 50px; }
   .site-footer .continue { padding: 6px 12px; }
 }
+.topic > .credit { font-size: 13px; color: var(--muted); margin-top: 4px; }
