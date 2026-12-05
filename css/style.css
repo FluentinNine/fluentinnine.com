@@ -200,6 +200,15 @@ h3 { font-size: 26px; }
 .resource .meta { font-size: 14px; color: var(--muted); }
 .resource .credit { font-size: 13px; color: var(--muted); }
 
+.topic-jump { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 36px; }
+.topic-jump a { font-size: 14px; text-decoration: none; padding: 5px 12px; border: 1px solid var(--rule); border-radius: 999px; background: var(--white); color: var(--plum); }
+.topic-jump a:hover, .topic-jump a:focus { background: var(--plum); color: var(--white); border-color: var(--plum); }
+.topic { margin: 0 0 40px; scroll-margin-top: 90px; }
+.topic h3 { font-size: 26px; color: var(--plum); margin-bottom: 14px; }
+.resource h4 { font-family: var(--sans); font-size: 17px; font-weight: 600; line-height: 1.4; margin: 0; }
+.resource h4 a { text-decoration: none; }
+.resource h4 a:hover, .resource h4 a:focus { text-decoration: underline; }
+
 /* Unlock screen */
 .unlock { max-width: 520px; border: 1px solid var(--rule); background: var(--white); padding: 34px 32px; }
 .unlock h2 { font-size: 32px; margin-bottom: 10px; }
